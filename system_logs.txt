@@ -1,0 +1,25 @@
+[2026-05-17 17:39:49] Client added: Juan Gabriel Ordonez.
+[2026-05-17 17:39:49] Operation 1 completed successfully.
+[2026-05-17 17:39:49] Operation 2 failed: Client name cannot be empty.
+[2026-05-17 17:39:49] Operation 3 failed: Client email is not valid.
+[2026-05-17 17:39:49] Service added: Room Reservation.
+[2026-05-17 17:39:49] Operation 4 completed successfully.
+[2026-05-17 17:39:49] Operation 5 failed: Room reservation hours must be greater than zero.
+[2026-05-17 17:39:49] Service added: Equipment Rental.
+[2026-05-17 17:39:49] Operation 6 completed successfully.
+[2026-05-17 17:39:49] Service added: Specialized Advisory.
+[2026-05-17 17:39:49] Operation 7 completed successfully.
+[2026-05-17 17:39:49] Reservation added for: Juan Gabriel Ordonez.
+[2026-05-17 17:39:49] Reservation confirmed for Juan Gabriel Ordonez.
+[2026-05-17 17:39:49] Reservation processed for Juan Gabriel Ordonez.
+[2026-05-17 17:39:49] Reservation process finished.
+[2026-05-17 17:39:49] Operation 8 completed successfully.
+[2026-05-17 17:39:49] Reservation added for: Juan Gabriel Ordonez.
+[2026-05-17 17:39:49] Reservation process error: Only confirmed reservations can be processed.
+[2026-05-17 17:39:49] Reservation process finished.
+[2026-05-17 17:39:49] Operation 9 completed successfully.
+[2026-05-17 17:39:49] Operation 10 failed: Reservation duration must be greater than zero.
+[2026-05-17 17:39:49] Reservation added for: Juan Gabriel Ordonez.
+[2026-05-17 17:39:49] Reservation confirmation error: The service Specialized Advisory is not available.
+[2026-05-17 17:39:49] Operation 11 failed: The reservation could not be confirmed.
+[2026-05-17 17:39:49] Operation 12 completed successfully.
